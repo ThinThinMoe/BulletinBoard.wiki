@@ -1,5 +1,5 @@
 # Welcome to the BulletinBoard wiki!
-## --- Setup Error and Answer ------
+## Setup Error and Answer
 
 **Error :** Webpacker::Manifest::MissingEntryError in Pages#home
 
